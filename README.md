@@ -21,7 +21,7 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
 
-- <a name="requirement_aws"></a> [aws](#requirement\_aws) (~> 5.0)
+- <a name="requirement_aws"></a> [aws](#requirement\_aws) (5.100.0)
 
 ## Providers
 
@@ -181,8 +181,8 @@ Description: IAM-internal stable identifier (format: `AROA...`). Distinct from `
 
 The following resources are used by this module:
 
-- [aws_iam_role.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role) (resource)
-- [aws_iam_role_policy_attachment.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role_policy_attachment) (resource)
+- [aws_iam_role.this](https://registry.terraform.io/providers/hashicorp/aws/5.100.0/docs/resources/iam_role) (resource)
+- [aws_iam_role_policy_attachment.this](https://registry.terraform.io/providers/hashicorp/aws/5.100.0/docs/resources/iam_role_policy_attachment) (resource)
 
 ## Usage
 
@@ -238,7 +238,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 5.0"
+      version = "5.100.0"
     }
   }
 }
@@ -290,7 +290,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 5.0"
+      version = "5.100.0"
     }
   }
 }
